@@ -1,0 +1,11 @@
+# Claude / Claude Code
+.claude/
+.claude.json
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.anthropic/
+
+# Python
+__pycache__/
+*.py[cod]
